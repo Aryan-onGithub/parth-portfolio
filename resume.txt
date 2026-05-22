@@ -1,0 +1,7 @@
+This is a placeholder for your resume.pdf file.
+Please replace this file with your actual resume PDF.
+
+To deploy:
+1. Create a proper resume.pdf file
+2. Place it in the public/ directory at the root of the project
+3. The download functionality in cv-download.tsx will reference /resume.pdf
